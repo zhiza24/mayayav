@@ -252,3 +252,99 @@ h1 em,h2 em{font-weight:500;color:var(--gold)}
   .mobile-buy .btn{min-height:43px;padding:11px 17px;flex:1}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
+
+
+/* Desktop refinement: contained layout, tighter rhythm and direct purchase CTAs */
+@media (min-width: 1000px) {
+  .wrap { width: min(1080px, calc(100% - 80px)); }
+  .section-pad { padding: 78px 0; }
+  .hero-grid {
+    min-height: 555px;
+    grid-template-columns: 1.08fr .92fr;
+    gap: 20px;
+    padding-top: 38px;
+    padding-bottom: 48px;
+  }
+  .hero h1 { font-size: clamp(58px, 5.2vw, 70px); max-width: 600px; }
+  .hero-lead { max-width: 540px; font-size: 12px; line-height: 1.8; }
+  .hero-art { min-height: 420px; }
+  .hero-phone { width: 205px; }
+  .hero-glow { width: 360px; height: 360px; }
+  .orbit-one { width: 410px; height: 220px; }
+  .orbit-two { width: 300px; height: 410px; }
+  .game-features {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 10px;
+  }
+  .feature-card-wide {
+    grid-column: 1 / -1;
+    grid-template-columns: 66px 1fr;
+    min-height: 145px;
+    padding: 22px 26px;
+    align-items: center;
+  }
+  .feature-card-wide .feature-image {
+    width: 66px; height: 66px; grid-row: auto;
+  }
+  .feature-card { min-height: 218px; padding: 20px 18px; }
+  .feature-image { width: 50px; height: 50px; margin-bottom: 19px; }
+  .feature-card h3 { font-size: 23px; }
+  .feature-card p { font-size: 9px; }
+  .intro-heading { margin-bottom: 38px; }
+  .section-heading { margin-bottom: 38px; }
+  .journey-step { min-height: 116px; }
+  .screens-strip {
+    width: min(1080px, calc(100% - 80px));
+    margin: 0 auto;
+    padding: 0 0 12px;
+    gap: 18px;
+  }
+  .screen-shot { flex-basis: 190px; }
+  .reactor-section.section-pad { padding: 78px 0; }
+  .reactor-grid { gap: 55px; }
+  .reactor-art { height: 325px; }
+  .reactor-orbit-a { width: 360px; height: 185px; }
+  .reactor-orbit-b { width: 260px; height: 320px; }
+  .reactor-core { width: 140px; height: 140px; font-size: 52px; }
+  .who-grid { gap: 65px; }
+  .purchase-section { padding: 78px 0; }
+  .purchase-grid { gap: 60px; }
+  .offer-card { padding: 30px 28px 26px; }
+  .author-grid { max-width: 860px; }
+  .faq-grid { gap: 65px; }
+}
+@media (min-width: 641px) and (max-width: 999px) {
+  .wrap { width: min(900px, calc(100% - 48px)); }
+  .section-pad { padding: 68px 0; }
+  .hero-grid { min-height: 530px; }
+  .hero h1 { font-size: clamp(48px, 6vw, 62px); }
+  .hero-phone { width: 180px; }
+  .game-features { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .feature-card-wide { grid-column: 1 / -1; }
+  .screens-strip { padding-left: 24px; padding-right: 24px; }
+}
+@media (max-width: 640px) {
+  .section-pad { padding: 62px 0; }
+  .hero h1 { max-width: 540px; }
+}
+.btn {
+  background: #e2bd7a;
+  color: #171513;
+  border: 1px solid #ebcd91;
+  border-radius: 4px;
+  box-shadow: none;
+  font-weight: 800;
+  letter-spacing: .025em;
+}
+.btn:hover { background: #efd29a; filter: none; }
+.btn b { font: inherit; white-space: nowrap; }
+.header-buy {
+  background: #e2bd7a;
+  color: #171513;
+  border: 1px solid #ebcd91;
+  padding: 10px 15px;
+  font-weight: 800;
+  border-radius: 4px;
+}
+.header-buy b { font-weight: 800; white-space: nowrap; }
+.offer-price { font-size: 40px; }
