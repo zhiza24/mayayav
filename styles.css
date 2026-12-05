@@ -348,3 +348,35 @@ h1 em,h2 em{font-weight:500;color:var(--gold)}
 }
 .header-buy b { font-weight: 800; white-space: nowrap; }
 .offer-price { font-size: 40px; }
+
+/* Purchase path: keep the offer available while browsing */
+.site-header { position: sticky; top: 0; }
+.screens-offer {
+  margin-top: 30px;
+  padding: 18px 22px;
+  border: 1px solid rgba(216,179,111,.3);
+  background: rgba(10,12,13,.42);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+.screens-offer p {
+  margin: 0;
+  color: #d3c6b0;
+  font: 500 20px/1.2 var(--serif);
+}
+.screens-offer .btn { flex: 0 0 auto; }
+@media (min-width:1000px) {
+  .screens-offer { width: min(1080px, calc(100% - 80px)); }
+}
+@media (max-width:640px) {
+  .screens-offer {
+    margin-top: 22px;
+    padding: 17px;
+    display: grid;
+    gap: 14px;
+  }
+  .screens-offer p { font-size: 19px; }
+  .screens-offer .btn { width: 100%; }
+}
