@@ -60,7 +60,7 @@ h1 em,h2 em{font-weight:500;color:var(--gold)}
 .intro-heading{max-width:760px;margin:0 auto 55px;text-align:center}
 .intro-heading h2{font-size:clamp(39px,4.6vw,58px);margin-bottom:20px}
 .intro-lead{max-width:700px;margin:0 auto;color:#b9b1a3;font-size:12px;line-height:1.95}
-.game-features{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.game-features{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
 .feature-card{min-height:270px;padding:24px 22px;border:1px solid var(--line);background:linear-gradient(155deg,rgba(255,255,255,.035),rgba(255,255,255,.01));display:flex;flex-direction:column}
 .feature-card-wide{grid-column:span 2;display:grid;grid-template-columns:76px 1fr;gap:20px;align-content:center;min-height:270px;background:linear-gradient(135deg,rgba(216,179,111,.12),rgba(255,255,255,.02))}
 .feature-image{width:58px;height:58px;margin-bottom:25px;border:1px solid rgba(216,179,111,.35);background:#111315;border-radius:50%;display:grid;place-items:center;overflow:hidden}
@@ -154,7 +154,7 @@ h1 em,h2 em{font-weight:500;color:var(--gold)}
 .to-top{font-size:10px;color:#b4a58c}
 .footer-bottom{display:flex;justify-content:space-between;padding-top:17px;font-size:8px;letter-spacing:.07em;color:#837e73}
 .footer-bottom a{color:#bda779}
-.mobile-buy{display:none}
+.mobile-buy{display:none}.mobile-buy.is-hidden{transform:translateY(120%);pointer-events:none}
 @media(max-width:900px){
   .wrap{width:min(100% - 44px,760px)}
   .hero-grid{grid-template-columns:1fr  .8fr;gap:5px}
