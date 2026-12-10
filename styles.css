@@ -119,3 +119,12 @@ footer .sm{font-size:12px;opacity:.7;margin-top:6px}
 }
 @media(max-width:860px){.hphone{height:395px}.hphone .phone{width:190px;margin-right:50px}.hphone .p2{margin-right:-165px;top:46px}}
 @media(max-width:860px){.hphone .phone{margin-right:-50px}.hphone .p2{margin-right:-165px}.hphone{margin-bottom:6px}.htext{display:flex;flex-direction:column}.htext .eyebrow{order:3;align-self:flex-start;margin:4px 0 16px}.htext h1{order:1}.htext .lead{order:2}.htext .hero-cta{order:4}.htext .chips{order:5}}
+.pline{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin:0 0 14px;width:100%}
+.pline s,.price s{color:#a8977c;font-size:20px;text-decoration-color:#e0705a;text-decoration-thickness:2px}
+.pline b{font:700 30px Manrope,sans-serif;color:var(--gold)}
+.pline small,.price small{font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:#d9b77a;border:1px solid var(--line);border-radius:99px;padding:3px 10px}
+.price s{font-size:.55em;margin-right:8px}.price small{display:block;width:max-content;margin:10px auto 0;font-size:12px}
+.btn s{opacity:.55;font-weight:600;margin-right:2px}
+.pline small,.price small{text-transform:none;letter-spacing:0;font-size:14px;border:0;padding:0;color:#d9b77a;flex-basis:100%;font-family:Manrope,sans-serif;font-weight:600}
+.price small{margin-top:8px}
+@media(max-width:860px){.pline{justify-content:center;text-align:center}}

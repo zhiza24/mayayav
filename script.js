@@ -1,6 +1,6 @@
 (function(){
 var c=window.LANDING||{},$=function(s,r){return(r||document).querySelector(s)},$$=function(s){return[].slice.call(document.querySelectorAll(s))};
-$$("[data-price]").forEach(function(e){if(c.price)e.textContent=c.price});
+$$("[data-price]").forEach(function(e){if(c.price)e.textContent=c.price});$$("[data-old]").forEach(function(e){if(c.oldPrice)e.textContent=c.oldPrice;else e.remove()});$$("[data-note]").forEach(function(e){if(c.priceNote)e.textContent=c.priceNote;else e.remove()});
 $$(".buy").forEach(function(b){
  if(c.purchaseUrl){b.href=c.purchaseUrl;b.target="_blank";b.rel="noopener";return}
  b.addEventListener("click",function(e){e.preventDefault();$$(".soft").forEach(function(s){s.classList.add("on")})})
