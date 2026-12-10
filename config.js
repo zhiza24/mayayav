@@ -1,9 +1,14 @@
-/* Настройки лендинга. Вставь ссылку LavaTop в purchaseUrl, когда она будет готова. */
+/* Настройки лендинга: цена, ссылка оплаты, книги и баннеры. */
 window.LANDING = {
   price: "4 999 ₽",
   purchaseUrl: "https://app.lava.top/products/ec288f51-152c-4a12-836c-c8abe1e2b574",
-  /* Книги: [{title:"", description:"", url:"", cover:""}] — блок появится сам, когда список не пуст. */
+  /* Книги: {title, description, url, cover} */
   books: [],
-  /* Рекламные места: [{title:"", description:"", url:"", image:""}] — блок появится сам, когда список не пуст. */
-  ads: []
+  /* Баннеры: {title, description, url, icon или image, button}. Для платной рекламы добавь tag:"Реклама" (по закону нужна пометка). */
+  ads: [
+    {icon:"📖", title:"Книги Майи Явь", description:"«Путь Алхимика» и другие книги автора", url:"", button:"Смотреть книги"},
+    {icon:"▶", title:"YouTube", description:"Видео о состояниях, целях и самонастройке", url:"", button:"Смотреть"},
+    {icon:"✈", title:"Telegram", description:"Короткие практики и новости игры", url:"", button:"Подписаться"},
+    {icon:"◎", title:"Instagram", description:"Вдохновение и жизнь автора", url:"", button:"Открыть"}
+  ]
 };
