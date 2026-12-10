@@ -94,3 +94,4 @@ footer .sm{font-size:12px;opacity:.7;margin-top:6px}
  .step .phone{width:250px;margin:0 auto}
  .ag{flex-direction:column;text-align:center;padding:28px}.ag h2{text-align:center}
 }
+.phone img{width:100%;height:auto;aspect-ratio:9/16;object-fit:cover;object-position:top}
