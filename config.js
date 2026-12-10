@@ -1,8 +1,8 @@
 /* Настройки лендинга: цена, ссылка оплаты, книги и баннеры. */
 window.LANDING = {
   price: "4 999 ₽",
-  oldPrice: "10 000 ₽",
-  priceNote: "Цена запуска. С января 2027 года — 10 000 ₽",
+  oldPrice: "7 999 ₽",
+  priceNote: "Цена запуска. С января 2027 года — 7 999 ₽",
   purchaseUrl: "https://app.lava.top/products/ec288f51-152c-4a12-836c-c8abe1e2b574",
   /* Книги: {title, description, url, cover} */
   books: [],
