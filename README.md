@@ -1,6 +1,6 @@
 # Майя Явь — лендинг игры «Путь современного Алхимика»
 
-Сайт: https://zhiza24.github.io/mayayav/
+Сайт: https://mayayav.ru/
 
 - `index.html`, `styles.css`, `script.js` — продающий лендинг (для ссылок из Instagram и YouTube).
 - `config.js` — цена (`price`), ссылка оплаты LavaTop (`purchaseUrl`), книги (`books`), рекламные места (`ads`). Пока `purchaseUrl` пустой, кнопка показывает «Оплата откроется скоро».
